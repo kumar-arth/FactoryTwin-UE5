@@ -1,0 +1,45 @@
+# Unreal Engine generated / local build folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Platforms/*/Binaries/
+Platforms/*/Intermediate/
+
+# Visual Studio / IDE files
+.vs/
+.vscode/
+.idea/
+.vsconfig
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.xcodeproj
+*.xcworkspace
+
+# Compiled / temp files
+*.obj
+*.pdb
+*.log
+*.tmp
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local notes / docs
+docs/
