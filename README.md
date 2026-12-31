@@ -6,6 +6,12 @@ Engineered to bridge live industrial data pipelines with real-time 3D visualizat
 
 ---
 
+## Demo
+
+<!-- Drag & drop FactoryTwin_Demo_1080p.mp4 on its own line below in GitHub's web editor (auto-embeds as an inline video player), or paste your YouTube link here. -->
+
+---
+
 ## Screenshots
 
 | Nominal (`OK`) | Predictive Early Warning (`PRE-FAULT`) | Active Fault (`FAULT`) |
